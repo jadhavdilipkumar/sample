@@ -1,3 +1,10 @@
 Hello World!!
+<<<<<<< HEAD
 Welcome to Git & GitHub
 
+=======
+Welcome to Git & Github
+hello good morning
+good afternoon
+good night
+>>>>>>> 16f4d99d5f9d197cd98979ce796002f9b99bb2a8
